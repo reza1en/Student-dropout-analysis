@@ -1,6 +1,6 @@
 # Student Dropout Analysis
 ![Result](https://github.com/reza1en/Student-dropout-analysis/blob/main/Student%20Dropout%20Analysis.png)<br>
-According to this dashboard the main driver of student dropout is high stress index, because 40.03% of dropout is caused by high stress.<br>
-Also dropout students is less use AI then still studies – this mean that they was less interested in study then others or not using AI for some reason.<br>
-However with scolarship average percent of dropout is descended from 22% to 13.08%, same thing is applied to stress index, students dropout caused by stress is decreased from 40.03% to 28.30%, which is a good indicator.<br>
-in summary, student dropout is caused by insufficient use of AI among students, and high stress index, which is caused by poor financial situation.
+According to this dashboard, the main factor associated with student dropouts is the high stress index, accounting for **40.03%** of all cases.<br>
+Additionally, student who drop out use AI less frequently than active students, which may indicate lower engagement in their studies..<br>
+However, among students with scholarship average dropout rate is decreases from **22%** to **13.08%**, the same applies to the stress index: the share of dropouts with high stress drops from **40.03%** to **28.30%**, showing a good positive impact.<br>
+In summary, student dropouts are closely linked to low academic engagement (reflected in lower AI usage), and high stress levels, which can be significantly mitigated through financial support.
