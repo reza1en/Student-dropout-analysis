@@ -4,3 +4,5 @@ According to this dashboard, the main factor associated with student dropouts is
 Additionally, students who drop out use AI less frequently than active students, which may indicate lower engagement in their studies..<br>
 However, among students with scholarship average dropout rate is decreases from **22%** to **13.08%**, the same applies to the stress index: the share of dropouts with high stress drops from **40.03%** to **28.30%**, showing a strong positive impact.<br>
 In summary, student dropouts are closely linked to low academic engagement (reflected in lower AI usage), and high stress levels, suggest that financial support may help reduce stress and dropout rates.
+## Reusourses
+Dataset was taken from [Kaggle](https://www.kaggle.com/datasets/vedauv/student-dropout-and-academic-success-12k), data analysis was commited in Power BI.
